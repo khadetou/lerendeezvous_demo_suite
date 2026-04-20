@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="48" fill="#2e2418"/>
+  <path d="M112 176l144-74 144 74v154l-144 82-144-82z" fill="#d4b58a"/>
+  <path d="M256 102v310" stroke="#9e7c52" stroke-width="14"/>
+  <path d="M112 176l144 84 144-84" stroke="#9e7c52" stroke-width="14"/>
+  <text x="256" y="470" text-anchor="middle" font-family="Lato, Arial, sans-serif" font-size="30" fill="#f8ead7">Packaging &amp; retail</text>
+</svg>

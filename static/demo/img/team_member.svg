@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="48" fill="#1f2430"/>
+  <circle cx="256" cy="180" r="92" fill="#f3d19c"/>
+  <path d="M96 442c24-86 88-132 160-132s136 46 160 132" fill="#c9a247"/>
+  <path d="M168 164c18-56 62-84 88-84s70 28 88 84" fill="#0f1117"/>
+  <text x="256" y="482" text-anchor="middle" font-family="Lato, Arial, sans-serif" font-size="34" fill="#f7f1e7">Équipe démo</text>
+</svg>

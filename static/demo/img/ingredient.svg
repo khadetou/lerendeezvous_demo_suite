@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="48" fill="#163022"/>
+  <ellipse cx="256" cy="350" rx="168" ry="88" fill="#5a8d55"/>
+  <path d="M182 268c0-68 50-126 74-126 19 0 53 38 70 90 12 36-10 72-48 72-40 0-96 8-96-36z" fill="#9bcf5a"/>
+  <path d="M218 152c18-54 48-92 72-92 22 0 52 36 74 88" fill="none" stroke="#dce9b5" stroke-width="18" stroke-linecap="round"/>
+  <text x="256" y="474" text-anchor="middle" font-family="Lato, Arial, sans-serif" font-size="30" fill="#edf4da">Ingrédients frais</text>
+</svg>

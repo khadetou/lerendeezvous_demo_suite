@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_lerdv_demo_replay_wizard_form" model="ir.ui.view">
+        <field name="name">lerdv.demo.replay.wizard.form</field>
+        <field name="model">lerdv.demo.replay.wizard</field>
+        <field name="arch" type="xml">
+            <form string="Rejouer la démonstration">
+                <sheet>
+                    <group>
+                        <field name="note" widget="html" nolabel="1" readonly="1"/>
+                    </group>
+                </sheet>
+                <footer>
+                    <button name="action_replay_demo" string="Rejouer la démonstration complète" type="object" class="btn-primary"/>
+                    <button string="Fermer" class="btn-secondary" special="cancel"/>
+                </footer>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_lerdv_demo_replay_wizard" model="ir.actions.act_window">
+        <field name="name">Démonstration Le Rendez Vous</field>
+        <field name="res_model">lerdv.demo.replay.wizard</field>
+        <field name="view_mode">form</field>
+        <field name="target">new</field>
+    </record>
+
+    <menuitem
+        id="menu_lerdv_demo_replay"
+        name="Démonstration"
+        parent="point_of_sale.menu_point_config_product"
+        action="action_lerdv_demo_replay_wizard"
+        sequence="95"
+        groups="point_of_sale.group_pos_manager"
+    />
+</odoo>
